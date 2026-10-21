@@ -3,12 +3,12 @@
 * **Two buildings.** The assembly building and the hangar are the only buildings of the space centre with
   an inside (see [the other buildings](The-other-buildings)); the others' menus show a kerbal in front of
   a painted backdrop, or a picture.
-* **Nobody sees you.** You have no body: looking down, there are no feet; there is no sound of steps (the
-  game has none to use); the ground crew walk their rounds and drive their trucks without knowing you are
-  there, and one who walks or drives into you pushes you aside. Walking in from the space centre, a truck
-  may be passing the doorway just in front of you.
-* **Only walking.** Steps up to 0.3 m and slopes up to 50 degrees are climbed, as a kerbal would; ladders
-  are not, and parts cannot be picked up, moved or used while walking. The editor's own keys do nothing
+* **Nobody sees you.** You have no body: looking down, there are no feet (your steps are heard since 0.3.0, made
+  by the mod, as the game has none to use). The ground crew on foot make way for you (since 0.3.0: see How it works), but
+  their trucks do not: one driven into you pushes you aside. Walking in from the space centre, a truck may be passing the
+  doorway just in front of you.
+* **Only walking.** Steps up to 0.3 m and slopes up to 50 degrees are climbed, as a kerbal would, and (since
+  0.3.0) the ladders a kerbal can climb; parts cannot be picked up, moved or used while walking. The editor's own keys do nothing
   until the walk ends.
 * **Outside, the editor's scene is a stage set.** Through the doors one can walk out onto the crawlerway
   towards the launch pad, or onto the runway from the hangar, on the space centre's own ground; but the

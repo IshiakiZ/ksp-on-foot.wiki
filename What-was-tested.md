@@ -115,6 +115,25 @@ day after a time warp):
 (the test's aim held the view low for most of it, then looked up the rocket); walking into the hangar from
 outside its door.
 
+**0.3.0, footsteps** (2026-10-18, the assembly building, development build): a scripted walk of four seconds, a
+pause and a run of three, the game's sound recorded; the steps heard counted from it: 11 walking, 14 running, as the
+strides give (see [How it works](How-it-works#footsteps-since-030)); each peaking about 27 dB under full scale walking
+and 25 running. Not yet tried: a grating, soft ground, a landing from a jump, and Windows.
+
+**0.3.0, the head as a person's** (2026-10-18, the assembly building): the eyes' height and sway traced frame by frame
+through a walk, a run and a jump: as [How it works](How-it-works#setting-off) has it. Not looked at in a film yet.
+
+**0.3.0, the ground crew make way** (2026-10-18, the assembly building, twice): the walker put five metres ahead of a
+crewman walking towards it, and left standing: with the setting on, the crewman slowed, stepped aside 1.3 and 1.8 m in
+all and passed 1.15 and 0.97 m off; off, it walked on into the walker (0.43 m between them). One standing about, and the
+trucks, not tried.
+
+**0.3.0, ladders** (2026-10-18 and 19, the tank lying beside the assembly building): the 34 ladders of the space centre
+listed (all shapes the game tags "Ladder"); the walker put at the foot of the tank's ladder, facing it, and walked forward:
+it took hold and climbed at 0.7 m/s, 0.9 to 6.1 m in seven and a half seconds, three times; walked on for thirteen seconds,
+it stepped over the top onto the tank (6.75 m), walked along it and off its far end, falling to a ledge 4.7 m up. Going
+down, letting go, a craft's ladder and Windows not tried yet.
+
 **The space centre's other buildings**: the Astronaut Complex opened and closed again; the other three
 menus were read without opening them (they are closed in a sandbox game); Gene's and Wernher's portrait
 sets were made for a moment and photographed. See [the other buildings](The-other-buildings).
