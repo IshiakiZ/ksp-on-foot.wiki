@@ -31,6 +31,13 @@ Install [Keystone](https://github.com/IshiakiZ/ksp-keystone) first: it is a down
   parts instead.
 * The same page has the walking and running speeds, the eye height, the mouse, the field of view, and
   how much the head moves with each step.
+* With Keystone 0.11.0 the page has a Simple view and an Advanced one, which adds seven finer details (with an older
+  Keystone they are on the page with the rest), each as installed the walk as it was before them: **How high you jump**
+  (0.5 m, 0 to 1.5), **The highest step walked up** (0.3 m, 0.05 to 0.6) and **The steepest slope walked up** (50°, 20 to
+  75); **Coming down to your eyes** (0.7 s) and **Rising back** (0.45 s), how long the view takes to come down from the
+  game's camera when you set off and to rise back when you stop (0.1 to 3 s); **Room the crew give you passing** (1 m, 0.3
+  to 2.5), how far off one walking towards you steps aside to pass, and **Room the crew give you standing** (1.25 m, 0.5 to
+  3), how near you may come before one standing about steps back.
 
 The other buildings of the space centre have no inside to walk in: their menus show a kerbal in front of a
 painted backdrop, or a picture ([what was found](The-other-buildings)).
